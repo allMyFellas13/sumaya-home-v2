@@ -178,7 +178,8 @@ h1 em,h2 em{font-family:var(--serif-i);font-style:italic;font-weight:500}
 .ftr-city{position:absolute;right:calc(-1*var(--pad));bottom:0;width:min(62.5vw,924px);height:auto;pointer-events:none}
 .ftr-mark b{display:block;font:600 clamp(56px,11.5vw,170px)/.9 var(--logo);letter-spacing:-.01em}
 .ftr-mark i{display:block;font:400 clamp(48px,9.5vw,140px)/1 var(--pal);font-style:normal}
-.ftr-copy{margin-top:22px;font-size:14px !important;color:var(--muted)}
+.ftr-photo{margin-top:26px;font-size:14px !important;line-height:1.6 !important;color:var(--muted)}.ftr-photo a{text-decoration:underline;text-underline-offset:3px}
+.ftr-photo+.ftr-copy{margin-top:8px}.ftr-copy{margin-top:22px;font-size:14px !important;color:var(--muted)}
 
 
 /* круглая кнопка связи, только телефон */
